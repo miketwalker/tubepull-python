@@ -18,7 +18,7 @@ with TubePull() as tp:  # reads TUBEPULL_API_KEY
 - Sync `TubePull` and async `AsyncTubePull` clients with the same methods
 - Typed dataclasses for every response, plus a typed exception for every API error
 - Polling with backoff, `Retry-After` handling on 429s, and file saving that streams to disk and checks the size
-- One dependency: [`httpx`](https://www.python-httpx.org/). Python 3.9+
+- One dependency: [`httpx`](https://www.python-httpx.org/). Python 3.10+
 
 ## Install
 
