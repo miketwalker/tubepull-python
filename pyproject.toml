@@ -1,0 +1,73 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tubepull"
+dynamic = ["version"]
+description = "Official Python SDK for the TubePull video download API: download YouTube, TikTok, Instagram, Reddit, X and Twitch videos as MP4 or MP3."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Moondust Studios", email = "mike@moonduststudios.com" }]
+keywords = [
+  "tubepull", "video download api", "youtube download api", "tiktok api",
+  "instagram api", "reddit video", "twitter video", "mp3", "mp4", "sdk", "openapi",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = ["httpx>=0.23,<1"]
+
+[project.urls]
+Homepage = "https://tubepull.com/developers"
+Documentation = "https://tubepull.com/developers/docs"
+"API reference (OpenAPI)" = "https://tubepull.com/developers/openapi.json"
+Source = "https://github.com/miketwalker/tubepull-python"
+Issues = "https://github.com/miketwalker/tubepull-python/issues"
+Changelog = "https://github.com/miketwalker/tubepull-python/blob/main/CHANGELOG.md"
+Examples = "https://github.com/miketwalker/tubepull-video-download-api"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-asyncio>=0.21", "respx>=0.20", "ruff>=0.5", "mypy>=1.8", "build", "twine"]
+
+[tool.hatch.version]
+path = "src/tubepull/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tubepull"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/tubepull", "tests", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["UP006", "UP007", "UP035", "UP045"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+files = ["src/tubepull"]
