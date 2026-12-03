@@ -1,6 +1,6 @@
 """Official Python SDK for the TubePull Developer API.
 
-Turn a public YouTube, TikTok, Instagram, Reddit, X, Twitch or Facebook URL
+Turn a public YouTube, TikTok, Instagram, X, Twitch or Facebook URL
 into a finished MP4 or MP3 file::
 
     from tubepull import TubePull

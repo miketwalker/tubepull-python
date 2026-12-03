@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "tubepull"
 dynamic = ["version"]
-description = "Official Python SDK for the TubePull video download API: download YouTube, TikTok, Instagram, Reddit, X and Twitch videos as MP4 or MP3."
+description = "Official Python SDK for the TubePull video download API: download YouTube, TikTok, Instagram, X and Twitch videos as MP4 or MP3."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -13,7 +13,7 @@ requires-python = ">=3.10"
 authors = [{ name = "Moondust Studios", email = "mike@moonduststudios.com" }]
 keywords = [
   "tubepull", "video download api", "youtube download api", "tiktok api",
-  "instagram api", "reddit video", "twitter video", "mp3", "mp4", "sdk", "openapi",
+  "instagram api", "twitter video", "mp3", "mp4", "sdk", "openapi",
 ]
 classifiers = [
   "Development Status :: 4 - Beta",
